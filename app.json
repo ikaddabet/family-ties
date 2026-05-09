@@ -1,0 +1,52 @@
+{
+  "expo": {
+    "name": "Family Ties",
+    "slug": "family-ties",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "userInterfaceStyle": "light",
+    "newArchEnabled": true,
+    "splash": {
+      "image": "./assets/splash-icon.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#0f5132"
+    },
+    "android": {
+      "package": "com.iaddabet.familyties",
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f5132"
+      },
+      "edgeToEdgeEnabled": true,
+      "predictiveBackGestureEnabled": false,
+      "permissions": [
+        "android.permission.SCHEDULE_EXACT_ALARM",
+        "android.permission.POST_NOTIFICATIONS",
+        "android.permission.READ_CONTACTS",
+        "android.permission.WRITE_CONTACTS"
+      ]
+    },
+    "plugins": [
+      [
+        "expo-notifications",
+        {
+          "color": "#0f5132"
+        }
+      ],
+      "expo-sqlite",
+      [
+        "expo-contacts",
+        {
+          "contactsPermission": "Family Ties needs access to your phone contacts so you can pick people to track."
+        }
+      ]
+    ],
+    "extra": {
+      "eas": {
+        "projectId": "5713b080-bdeb-4c71-9bec-7fca2fedf0af"
+      }
+    },
+    "owner": "ikaddabet"
+  }
+}
